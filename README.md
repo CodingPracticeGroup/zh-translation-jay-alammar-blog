@@ -1,8 +1,8 @@
-# jay-alammar-blog-zh
+# zh-translation-jay-alammar-blog
 
 Jay Alammar（[jalammar.github.io](https://jalammar.github.io) / [Language Models & Co.](https://newsletter.languagemodels.co)）所著 “The Illustrated”（图解）系列技术博客的**简体中文翻译**静态站点。
 
-- 在线地址（GitHub Pages，gh-pages 分支）：https://codingpracticegroup.github.io/jay-alammar-blog-zh/
+- 在线地址（GitHub Pages，gh-pages 分支）：https://codingpracticegroup.github.io/zh-translation-jay-alammar-blog/
 - 首页为按原文发表时间倒序排列的文章列表；点击进入各篇简体中文译文。
 - 图片、视频一律直接引用原站资源（`jalammar.github.io/images/...` 与 `substackcdn.com/...`），本仓库不存储图片。
 
@@ -63,11 +63,11 @@ rm -rf /tmp/gh-pages-jay && mkdir /tmp/gh-pages-jay && cd /tmp/gh-pages-jay
 git init -q -b gh-pages
 cp -r <repo>/site/* .
 git add -A && git commit -m "site update"
-git remote add origin git@github.com:CodingPracticeGroup/jay-alammar-blog-zh.git
+git remote add origin git@github.com:CodingPracticeGroup/zh-translation-jay-alammar-blog.git
 git push -f origin gh-pages
 ```
 
-若尚未开启 Pages：仓库 Settings → Pages → Build and deployment，Source 选 `Deploy from a branch`，Branch 选 `gh-pages` / `/(root)`（仅首次需要）。可用 `gh api repos/CodingPracticeGroup/jay-alammar-blog-zh/pages --jq .status` 查询构建状态。
+若尚未开启 Pages：仓库 Settings → Pages → Build and deployment，Source 选 `Deploy from a branch`，Branch 选 `gh-pages` / `/(root)`（仅首次需要）。可用 `gh api repos/CodingPracticeGroup/zh-translation-jay-alammar-blog/pages --jq .status` 查询构建状态。
 
 ## 许可与出处
 
